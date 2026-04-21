@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Thêm bác sĩ</h2>
+
+<form th:action="@{/save}" method="post">
+    ID: <input name="id"/><br>
+    Name: <input name="name"/><br>
+    Specialty: <input name="specialty"/><br>
+    Phone: <input name="phone"/><br>
+    Avatar: <input name="avatar"/><br>
+
+    <button type="submit">Save</button>
+</form>
+
+</body>
+</html>
